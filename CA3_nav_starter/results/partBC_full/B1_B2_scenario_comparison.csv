@@ -1,0 +1,5 @@
+experiment,scenario,planner,trials,success_rate,avg_path_length_success,std_path_length_success,avg_time_sec,avg_effort
+B1_B2_scenario_comparison,open,PRM,20,1.0,24.450540732821345,0.060866674720605765,1.1829598500014982,300.0
+B1_B2_scenario_comparison,open,RRT,20,1.0,28.721456752038943,0.8040381233652053,0.05808179999949061,193.35
+B1_B2_scenario_comparison,narrow,PRM,20,1.0,18.020353770041094,1.7715306978466632,2.114101929998287,300.0
+B1_B2_scenario_comparison,narrow,RRT,20,1.0,21.721057383969935,2.528779791450482,0.07357457000034628,164.35

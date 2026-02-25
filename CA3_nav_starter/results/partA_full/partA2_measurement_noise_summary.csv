@@ -1,0 +1,13 @@
+sweep,path,scale,metric,final_mean,final_std
+measurement_noise,looping_revisit,0.5,pose_error,0.6203172664628197,0.4435917726582758
+measurement_noise,looping_revisit,0.5,pose_uncertainty,0.6414526450833817,0.8225277790639425
+measurement_noise,looping_revisit,0.5,avg_landmark_uncertainty,0.15150117078221695,0.017866713115212218
+measurement_noise,looping_revisit,0.5,landmarks_tracked,15.0,0.0
+measurement_noise,looping_revisit,1.0,pose_error,0.6917143182933508,0.46861566671398686
+measurement_noise,looping_revisit,1.0,pose_uncertainty,0.7372851423575523,0.8145688473558109
+measurement_noise,looping_revisit,1.0,avg_landmark_uncertainty,0.192074336243589,0.025154956270563158
+measurement_noise,looping_revisit,1.0,landmarks_tracked,15.0,0.0
+measurement_noise,looping_revisit,2.0,pose_error,0.9074307867957943,0.5662569132504608
+measurement_noise,looping_revisit,2.0,pose_uncertainty,0.8627785449719194,0.8120471832058651
+measurement_noise,looping_revisit,2.0,avg_landmark_uncertainty,0.25225864592479885,0.039052061295128046
+measurement_noise,looping_revisit,2.0,landmarks_tracked,15.0,0.0

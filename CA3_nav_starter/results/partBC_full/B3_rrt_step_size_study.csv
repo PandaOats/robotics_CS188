@@ -1,0 +1,4 @@
+experiment,scenario,step_size,trials,success_rate,avg_path_length_success,std_path_length_success,avg_time_sec,avg_effort
+B3_rrt_step_size,narrow,0.2,20,1.0,20.929182788000297,1.120495658658353,0.19902961000116193,346.7
+B3_rrt_step_size,narrow,0.5,20,1.0,21.500597213031508,2.01578597242668,0.0661535549988912,159.4
+B3_rrt_step_size,narrow,1.0,20,1.0,22.56448540488133,3.3548214479497704,0.045354804999078624,102.3

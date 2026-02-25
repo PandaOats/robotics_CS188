@@ -1,0 +1,13 @@
+sweep,path,scale,metric,final_mean,final_std
+process_noise,looping_revisit,0.5,pose_error,0.1658284977924249,0.04956418346795954
+process_noise,looping_revisit,0.5,pose_uncertainty,0.2582598478674482,0.013417913447401397
+process_noise,looping_revisit,0.5,avg_landmark_uncertainty,0.1944512980003723,0.026321436632403314
+process_noise,looping_revisit,0.5,landmarks_tracked,15.0,0.0
+process_noise,looping_revisit,1.0,pose_error,0.180215290401533,0.013498984554824608
+process_noise,looping_revisit,1.0,pose_uncertainty,0.2978040374775912,0.01665373425781755
+process_noise,looping_revisit,1.0,avg_landmark_uncertainty,0.2555338949490874,0.003002862728230332
+process_noise,looping_revisit,1.0,landmarks_tracked,15.0,0.0
+process_noise,looping_revisit,2.0,pose_error,0.16500974124470574,0.01678842663958728
+process_noise,looping_revisit,2.0,pose_uncertainty,0.3603273642511958,0.010603017792741948
+process_noise,looping_revisit,2.0,avg_landmark_uncertainty,0.3290897429479831,0.00478566630810387
+process_noise,looping_revisit,2.0,landmarks_tracked,15.0,0.0
