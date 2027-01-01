@@ -16,7 +16,6 @@ VIEWPOINTS = ["frontview", "agentview", "sideview"]
 
 """
 Hand-eye camera calibration for a simulated robot arm (robosuite).
-Complete the functions marked with TODO to implement hand-eye calibration.
 """
 
 # ==============================================================================

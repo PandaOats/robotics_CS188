@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """
-Parts B/C experiment runner.
+Experiment runner for the PRM and RRT motion planners.
 
 Generates:
 - Scenario comparisons for PRM vs RRT
 - Parameter studies for each planner
-- Baseline vs improved planner comparisons (Part C)
+- Baseline vs improved planner comparisons
 - CSV tables and report-ready plots
 """
 

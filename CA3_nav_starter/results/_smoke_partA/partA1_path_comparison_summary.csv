@@ -1,9 +1,0 @@
-experiment,path,metric,final_mean,final_std
-A1_path_comparison,greedy_forward,pose_error,0.287144798362517,0.0407139408318299
-A1_path_comparison,greedy_forward,pose_uncertainty,0.3186398359634558,0.009107237243500016
-A1_path_comparison,greedy_forward,avg_landmark_uncertainty,0.23421815950959804,0.008971180754417857
-A1_path_comparison,greedy_forward,landmarks_tracked,15.0,0.0
-A1_path_comparison,looping_revisit,pose_error,0.36977840588847855,0.22061863081909608
-A1_path_comparison,looping_revisit,pose_uncertainty,0.3102204744321688,0.023175840361279038
-A1_path_comparison,looping_revisit,avg_landmark_uncertainty,0.22404562703859154,0.012215596118636887
-A1_path_comparison,looping_revisit,landmarks_tracked,15.0,0.0

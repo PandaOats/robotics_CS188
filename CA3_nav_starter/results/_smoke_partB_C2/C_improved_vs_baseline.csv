@@ -1,5 +1,0 @@
-experiment,scenario,planner,improved,trials,success_rate,avg_path_length_success,std_path_length_success,avg_time_sec,avg_effort
-C_improved_vs_baseline,narrow,PRM,False,3,1.0,17.121937539988036,0.05403982713100298,1.098191100002926,120.0
-C_improved_vs_baseline,narrow,PRM,True,3,1.0,17.121937539988036,0.05403982713100298,1.3168083666678285,120.0
-C_improved_vs_baseline,narrow,RRT,False,3,1.0,22.99617846106176,2.402768499409185,0.0982806999963941,194.33333333333334
-C_improved_vs_baseline,narrow,RRT,True,3,1.0,18.899759027246827,1.4227644383640534,0.2400860333291348,160.33333333333334

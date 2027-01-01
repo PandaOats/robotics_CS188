@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Part A experiment runner.
+Experiment runner for EKF-SLAM.
 
 Generates:
 - Path comparison metrics for two qualitatively different trajectories
